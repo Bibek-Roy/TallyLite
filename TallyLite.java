@@ -20,6 +20,7 @@ import java.util.*;
  *
  * NOTE: This is an educational replica inspired by Tally — not affiliated with Tally Solutions.
  */
+
 public class TallyLite implements Serializable {
     // ===== Domain Types =====
     public enum AccountType { ASSET, LIABILITY, EQUITY, INCOME, EXPENSE, CASH, BANK }
@@ -376,3 +377,4 @@ public class TallyLite implements Serializable {
         }
     }
 }
+
