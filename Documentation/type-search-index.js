@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"<Unnamed>","l":"TallyLite.Account"},{"p":"<Unnamed>","l":"TallyLite.AccountType"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"<Unnamed>","l":"TallyLite.Entry"},{"p":"<Unnamed>","l":"TallyLite"},{"p":"<Unnamed>","l":"TallyLite.Voucher"},{"p":"<Unnamed>","l":"TallyLite.VoucherType"}];updateSearchResults();
